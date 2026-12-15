@@ -2,81 +2,98 @@
 title: Privacy Policy
 ---
 
-# Privacy Policy
+# ViajanteUp — Privacy Policy
 
-**ViajanteUp**
-Last updated: 10 October 2026
+_Last updated: December 14, 2026_ · [Versão em português abaixo](#política-de-privacidade-pt-br)
 
-## In short
+ViajanteUp is a free, open-source Windows program that schedules and posts videos to the accounts you connect: YouTube, Facebook, Instagram and TikTok. It runs on your computer. **There is no ViajanteUp server, no account to create, no analytics and no advertising.**
 
-ViajanteUp is a personal desktop application that runs on its owner's own
-computer. It has no server, no database and no analytics. It does not collect,
-transmit or sell anyone's data. It posts the owner's own videos to the owner's
-own TikTok account, and nothing else.
+## What the program stores, and where
 
-## Who runs this application
+Everything stays on your computer:
 
-ViajanteUp is built and used by a single creator to publish their own travel
-videos to their own TikTok account. It is not offered as a service to other
-people and has no other users.
+- **Settings and the video queue:** in `%APPDATA%\ViajanteUp`.
+- **Login tokens for the networks you connect:** in `%APPDATA%\ViajanteUp`.
+- **Your video files:** they stay in the folders you choose.
 
-## What the application stores, and where
+The developer never receives any of this data.
 
-Everything the application stores is written to the folder it runs from, on the
-owner's computer. Nothing is uploaded anywhere except to TikTok's own API.
+## What is sent, and to whom
 
-| What | Why | Where |
+The program only talks to services you turn on yourself:
+
+| Service | What is sent | When |
 |---|---|---|
-| TikTok access and refresh tokens | To post on the owner's behalf without logging in every time | A local file on the owner's computer |
-| Video files | They are the content being published | The owner's own disk |
-| Captions, dates and upload status | So the application knows what to post and when | A local spreadsheet file |
+| YouTube (Google) | The video file, title, description, tags, schedule, and comments you write | When a scheduled upload runs or you post by hand |
+| TikTok | The video file, caption and the post settings you pick | Only when you click Post in the TikTok screen |
+| Facebook / Instagram (Meta) | The video file and caption | When a scheduled Reel runs or you post by hand |
+| AI provider you choose (Google Gemini, OpenAI or Anthropic) | The video's title, description and tags, to suggest better ones | Only if you add your own API key and use the AI button |
+| Discord | A short status message | Only if you add your own webhook |
+| Cloudflare (temporary link) | The video file, through a short-lived private link that Instagram downloads from | Only when posting a Reel to Instagram that way |
 
-The access token is obtained through TikTok's official OAuth flow, with PKCE,
-and is never sent to any party other than TikTok.
+ViajanteUp does not sell, share or use your data for anything else.
 
-## What the application does NOT do
+## Data the program reads from your accounts
 
-* It does not collect data about any TikTok user, including the owner's
-  followers, viewers or commenters.
-* It does not read, store or process other people's content.
-* It does not send any information to the developer or to any third party.
-* It does not use cookies, trackers or advertising identifiers.
-* It has no server component, so there is nothing to breach remotely.
+- **YouTube:** the channel name, and your videos' status and statistics, so the program can show them in its screens. The program uses YouTube API Services. See the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy).
+- **TikTok:** your nickname, username, avatar and the posting options your account allows. These are needed to show which account will receive the post.
+- **Meta:** the name of your Page and of the linked Instagram account.
 
-## Information received from TikTok
+## Permissions requested
 
-When the account is connected, the application requests only the permissions it
-needs to do its job:
+- **YouTube:** `youtube.upload` and `youtube.force-ssl`.
+- **TikTok:** `user.info.basic`, `video.upload` and `video.publish`.
+- **Meta:** only what posting Reels requires. These are the Page and Instagram publishing permissions.
 
-* `user.info.basic` — to show which account is about to receive a post, which
-  TikTok requires before publishing.
-* `video.upload` and `video.publish` — to upload and publish the owner's own
-  videos.
+## Removing your data
 
-The basic profile information returned (display name, avatar, open id) is held
-in memory while the application is open and is used only to show the account
-name on screen. It is not written to disk and not transmitted anywhere.
-
-## Retention and deletion
-
-Because all data is local, deleting it is entirely under the owner's control:
-deleting the token file disconnects the TikTok account, and deleting the
-application folder removes everything the application ever stored.
-
-The TikTok connection can also be revoked at any time from TikTok's own
-settings, under *Manage app permissions*. Revoking there immediately stops the
-application from being able to post.
+- **On your computer:** delete the `%APPDATA%\ViajanteUp` folder. That removes every setting and token.
+- **Revoking access on each network:**
+  - [Google account permissions](https://myaccount.google.com/permissions)
+  - TikTok: Settings › Security › Apps and services
+  - Facebook: Settings › Apps and websites
 
 ## Children
 
-The application is a personal publishing tool and is not directed at children.
-
-## Changes
-
-If this policy changes, the new version is published on this page with an
-updated date.
+ViajanteUp is not directed at children under 13.
 
 ## Contact
 
-Questions about this policy can be sent to the repository that hosts this page:
-<https://github.com/lucaszhm/viajanteup>
+lm_carneiro@hotmail.com
+
+---
+
+## Política de privacidade (PT-BR)
+
+_Última atualização: 14/12/2026_
+
+O ViajanteUp é um programa gratuito e de código aberto para Windows. Ele agenda e publica vídeos nas contas que você conectar: YouTube, Facebook, Instagram e TikTok. Ele roda no seu computador. **Não existe servidor do ViajanteUp, cadastro, analytics nem anúncios.**
+
+**O que fica guardado, e onde.** Tudo fica no seu computador:
+
+- **Configurações e fila de vídeos:** em `%APPDATA%\ViajanteUp`.
+- **Tokens de login das redes que você conectar:** em `%APPDATA%\ViajanteUp`.
+- **Seus vídeos:** continuam nas pastas que você escolher.
+
+O desenvolvedor não recebe nenhum desses dados.
+
+**O que é enviado, e para quem.** O programa só fala com os serviços que você mesmo ativar:
+
+- **YouTube, TikTok, Facebook e Instagram:** o arquivo de vídeo, o título ou legenda e as opções de postagem.
+- **O provedor de IA que você escolher:** título, descrição e tags. Só se você colocar a sua própria chave.
+- **Discord:** mensagens de status. Só se você colocar o seu próprio webhook.
+- **Cloudflare:** um link temporário para o Instagram baixar o vídeo.
+
+Nada é vendido nem usado para outro fim. O uso do YouTube segue os [Termos do YouTube](https://www.youtube.com/t/terms) e a [Política de Privacidade do Google](https://policies.google.com/privacy).
+
+**Como apagar seus dados.**
+
+- **No seu computador:** apague a pasta `%APPDATA%\ViajanteUp`. Isso remove todas as configurações e tokens.
+- **Em cada rede, para revogar o acesso:**
+  - Google: [permissões da conta](https://myaccount.google.com/permissions)
+  - TikTok: Configurações › Segurança › Apps e serviços
+  - Facebook: Configurações › Apps e sites
+
+**Contato:** lm_carneiro@hotmail.com
+
+<small>Not affiliated with, endorsed by or sponsored by TikTok, ByteDance, Google, YouTube or Meta.</small>

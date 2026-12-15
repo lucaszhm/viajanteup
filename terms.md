@@ -2,78 +2,30 @@
 title: Terms of Service
 ---
 
-# Terms of Service
+# ViajanteUp — Terms of Service
 
-**ViajanteUp**
-Last updated: 10 October 2026
+_Last updated: December 14, 2026_ · [Versão em português abaixo](#termos-de-uso-pt-br)
 
-## 1. What this application is
+1. **What it is.** ViajanteUp is free, open-source software for Windows. It posts videos that you choose to accounts that you connect. It is provided "as is", without warranty of any kind. See the [LICENSE](https://github.com/lucaszhm/viajanteup-app/blob/main/LICENSE).
+2. **Your content, your responsibility.** You are responsible for the videos, captions and music you post, and for following the rules of each network:
+   - [YouTube Terms of Service](https://www.youtube.com/t/terms)
+   - [TikTok Terms of Service](https://www.tiktok.com/legal/terms-of-service)
+   - [Meta Terms](https://www.facebook.com/terms.php) and [Instagram Terms of Use](https://help.instagram.com/581066165581870)
+3. **Your accounts.** You sign in with your own accounts. ViajanteUp never asks for your passwords; logins happen on each network's own page. You can disconnect at any time.
+4. **No guarantee of posting.** A network may reject, delay or limit posts. This includes daily limits and TikTok's rule that unaudited apps post as private. ViajanteUp is not liable for missed, late or failed posts.
+5. **Privacy.** See the [Privacy Policy](privacy.md).
+6. **Changes.** These terms may change with new versions. The date above shows the latest change.
+7. **Contact.** lm_carneiro@hotmail.com
 
-ViajanteUp is a personal desktop application that schedules and publishes
-its owner's own videos to the owner's own TikTok account. It runs locally on
-the owner's computer. It is not a hosted service, it is not sold, and it is not
-made available to other users.
+---
 
-## 2. Who may use it
+## Termos de uso (PT-BR)
 
-Only the owner of the application and of the connected TikTok account. There
-are no accounts to create, no subscriptions and no payments.
+1. **O que é.** O ViajanteUp é um programa gratuito e de código aberto para Windows. Ele publica os vídeos que você escolher nas contas que você conectar. É fornecido "como está", sem garantias.
+2. **Seu conteúdo, sua responsabilidade.** Você responde pelos vídeos, legendas e músicas que postar, e pelas regras de cada rede (YouTube, TikTok, Meta/Instagram).
+3. **Suas contas.** Você entra com as suas próprias contas, na página oficial de cada rede. O ViajanteUp nunca pede a sua senha. Você pode desconectar quando quiser.
+4. **Sem garantia de publicação.** As redes podem recusar, atrasar ou limitar posts. O ViajanteUp não se responsabiliza por posts que não saírem.
+5. **Privacidade.** Veja a [Política de privacidade](privacy.md).
+6. **Contato.** lm_carneiro@hotmail.com
 
-## 3. What it does
-
-* Uploads video files from the owner's computer to TikTok through TikTok's
-  official Content Posting API.
-* Lets the owner write a caption, choose who can watch the video, and choose
-  whether comments, Duet and Stitch are allowed, before anything is published.
-* Keeps a local list of which videos are scheduled for which date.
-
-Every publication is started deliberately by the owner, who reviews the caption
-and the settings for that specific video before it goes out.
-
-## 4. Content and responsibility
-
-All content published through this application belongs to its owner, who is
-solely responsible for it. The owner is responsible for holding the rights to
-the videos, images and audio they publish, and for complying with TikTok's
-Community Guidelines, Terms of Service, Music Usage Confirmation and, where
-applicable, Branded Content Policy.
-
-This application does not generate, alter or host content. It transmits files
-the owner selected, to the account the owner authorized.
-
-## 5. Relationship with TikTok
-
-This application is not affiliated with, endorsed by or sponsored by TikTok or
-ByteDance. It uses TikTok's public developer APIs under TikTok's Developer
-Terms of Service. TikTok may change, limit or withdraw API access at any time,
-which may stop the application from working.
-
-Use of TikTok through this application remains subject to TikTok's own terms.
-
-## 6. No warranty
-
-The application is provided as is, without warranty of any kind. Uploads can
-fail, networks can drop and APIs can change. The owner is expected to confirm
-on TikTok that a video was published as intended.
-
-## 7. Limitation of liability
-
-To the extent permitted by law, the developer is not liable for any loss
-arising from the use of this application, including failed or duplicated
-uploads, content published with the wrong settings, or any action TikTok takes
-on the connected account.
-
-## 8. Ending use
-
-The owner can disconnect the TikTok account at any time from TikTok's settings,
-under *Manage app permissions*, or simply delete the application folder. No
-data remains anywhere else, because there is nowhere else.
-
-## 9. Changes
-
-If these terms change, the new version is published on this page with an
-updated date.
-
-## 10. Contact
-
-<https://github.com/lucaszhm/viajanteup>
+<small>Not affiliated with, endorsed by or sponsored by TikTok, ByteDance, Google, YouTube or Meta.</small>

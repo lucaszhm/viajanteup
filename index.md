@@ -4,37 +4,41 @@ title: ViajanteUp
 
 # ViajanteUp
 
-A personal desktop application that schedules and publishes its owner's own
-travel videos to their own TikTok account.
+A free, open-source Windows application that schedules and publishes a
+creator's own videos to their own YouTube, TikTok, Facebook and Instagram
+accounts. Interface in English and Portuguese.
 
-It runs locally on one computer. There is no server, no database and no
-analytics. It does not collect anyone's data, and it publishes nothing without
-the owner reviewing the caption and the privacy settings for that specific
-video first.
+It runs locally on the user's computer. There is no ViajanteUp server, no
+account to create, no database and no analytics. Each person signs in with
+their own accounts, and their tokens are stored only on their own computer.
 
 * [Privacy Policy](privacy.md)
 * [Terms of Service](terms.md)
+* [Source code (MIT)](https://github.com/lucaszhm/viajanteup-app)
+* Support: lm_carneiro@hotmail.com
 
 ---
 
-### How it works
+### How posting to TikTok works
 
-1. The owner connects their own TikTok account through TikTok's official OAuth
-   flow, with PKCE. The resulting token is stored only on that computer.
-2. The owner picks a video from their own disk and writes a caption.
+1. The user connects their own TikTok account through TikTok's official
+   Login Kit for Desktop, with PKCE. The token is stored only on that computer.
+2. The user picks one of their own videos and writes the caption.
 3. Before publishing, the application shows which account will receive the
-   video and asks the owner to choose who can watch it and whether comments,
-   Duet and Stitch are allowed. Nothing is pre-selected.
-4. The video is uploaded through TikTok's Content Posting API.
+   video, a preview, and asks the user to choose who can watch it (nothing is
+   pre-selected), whether comments, Duet and Stitch are allowed, and whether the
+   video promotes a brand. TikTok's consent sentence is shown before the Post
+   button.
+4. The video is uploaded through TikTok's Content Posting API (Direct Post).
 
-### Permissions it asks for
+### TikTok permissions it asks for
 
 | Scope | Why |
 |---|---|
 | `user.info.basic` | To show which account is about to receive the post |
-| `video.upload` | To send the owner's video file to TikTok |
-| `video.publish` | To publish it with the caption and settings the owner chose |
+| `video.upload` | To send the user's video file to TikTok |
+| `video.publish` | To publish it with the caption and settings the user chose |
 
 Nothing else is requested, and no other account is ever touched.
 
-<small>Not affiliated with, endorsed by or sponsored by TikTok or ByteDance.</small>
+<small>Not affiliated with, endorsed by or sponsored by TikTok, ByteDance, Google, YouTube or Meta.</small>
