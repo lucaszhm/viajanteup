@@ -29,15 +29,15 @@ their own accounts, and their tokens are stored only on their own computer.
    pre-selected), whether comments, Duet and Stitch are allowed, and whether the
    video promotes a brand. TikTok's consent sentence is shown before the Post
    button.
-4. The video is uploaded through TikTok's Content Posting API (Direct Post).
+4. The video is uploaded through TikTok's Content Posting API (Direct Post), and the
+   application follows the post status until TikTok has processed it.
 
 ### TikTok permissions it asks for
 
 | Scope | Why |
 |---|---|
 | `user.info.basic` | To show which account is about to receive the post |
-| `video.upload` | To send the user's video file to TikTok |
-| `video.publish` | To publish it with the caption and settings the user chose |
+| `video.publish` | To send the user's video file and publish it with the caption and settings the user chose |
 
 Nothing else is requested, and no other account is ever touched.
 
